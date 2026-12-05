@@ -1,0 +1,18 @@
+
+[
+  {
+    "id": 1,
+    "title": "First sample task",
+    "status": "pending"
+  },
+  {
+    "id": 2,
+    "title": "Second sample task",
+    "status": "in_progress"
+  },
+  {
+    "id": 3,
+    "title": "Pick up my son",
+    "status": "done"
+  }
+]
